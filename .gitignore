@@ -1,0 +1,7 @@
+/game/tools_asset_info.bin
+/game/tools_thumbnail_cache.sqlite3*
+*.vmap_autosave
+*.vmap_bak
+*.mdmp
+Thumbs.db
+.DS_Store

@@ -1,0 +1,10 @@
+# Keep the exported addon byte-identical across checkouts.
+game/** -text
+content/** -text
+*.vmap binary
+*.vpk binary
+*.fbx binary
+*.vmdl_c binary
+*.vmat_c binary
+*.vtex_c binary
+*.vpcf_c binary

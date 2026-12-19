@@ -1,0 +1,31 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc40:version{da0ab1f8-9722-4910-94b8-10b6a08c0934} -->
+{
+ rootNode = {
+  _class = "RootNode"
+  children = [
+   { _class = "MaterialGroupList" children = [
+    { _class = "DefaultMaterialGroup" remaps = [ { from = "cylinder.vmat" to = "materials/volleyball_net/cord.vmat" },
+     { from = "net_mat_010x.vmat" to = "materials/volleyball_net/pole.vmat" },
+     { from = "net_mat_006x.vmat" to = "materials/volleyball_net/cord.vmat" },
+     { from = "net_mat_007x.vmat" to = "materials/volleyball_net/trim.vmat" },
+     { from = "net_mat_012x.vmat" to = "materials/volleyball_net/tape.vmat" },
+     { from = "net_mat_011x.vmat" to = "materials/volleyball_net/pole.vmat" },
+     { from = "net_mat_008x.vmat" to = "materials/volleyball_net/cord.vmat" },
+     { from = "material.vmat" to = "materials/volleyball_net/cord.vmat" }
+    ] use_global_default = false }
+   ] },
+   { _class = "PhysicsShapeList" children = [
+    { _class = "PhysicsShapeBox" name = "net" origin = [0.0,0,158.4] dimensions = [2,436.6,81.8] },
+    { _class = "PhysicsShapeBox" name = "post_left" origin = [0.0,-251.5,104.225] dimensions = [8.1,8.1,208.45] },
+    { _class = "PhysicsShapeBox" name = "post_right" origin = [0.0,251.5,104.225] dimensions = [8.1,8.1,208.45] },
+    { _class = "PhysicsShapeBox" name = "antenna_left" origin = [0.0,-198,218.95] dimensions = [1.44,1.44,39.3] },
+    { _class = "PhysicsShapeBox" name = "antenna_right" origin = [0.0,197.45,218.95] dimensions = [1.44,1.44,39.3] }
+   ] },
+   { _class = "RenderMeshList" children = [
+    { _class = "RenderMeshFile" name = "volleyball_net" filename = "models/volleyball_net/volleyball_net.fbx" import_scale = 0.09 }
+   ] }
+  ]
+ }
+}
+
+

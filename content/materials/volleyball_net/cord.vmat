@@ -1,0 +1,7 @@
+Layer0
+{
+ shader "global_lit_simple.vfx"
+ TextureColor "materials/volleyball_net/cord.png"
+ g_vColorTint "[1 1 1 0]"
+ F_RENDER_BACKFACES 1
+}
