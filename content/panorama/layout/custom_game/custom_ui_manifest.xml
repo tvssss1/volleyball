@@ -1,0 +1,6 @@
+<root>
+    <Panel>
+        <CustomUIElement type="HeroSelection" layoutfile="file://{resources}/layout/custom_game/vb_draft.xml" />
+        <CustomUIElement type="PregameStrategy" layoutfile="file://{resources}/layout/custom_game/vb_draft.xml" />
+    </Panel>
+</root>

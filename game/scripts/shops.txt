@@ -1,0 +1,16 @@
+"dota_shops"
+{
+ "misc"
+ {
+  "item" "item_vb_force"
+  "item" "item_vb_essence"
+  "item" "item_vb_harpoon"
+  "item" "item_vb_shadow"
+  "item" "item_vb_blink"
+  "item" "item_vb_halberd"
+  "item" "item_vb_shard"
+  "item" "item_vb_drum"
+  "item" "item_vb_manta"
+  "item" "item_vb_scepter"
+ }
+}

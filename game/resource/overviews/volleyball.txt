@@ -1,8 +1,7 @@
 volleyball
 {
 	material materials/overviews/volleyball.vmat
-	pos_x -6144
-	pos_y 6144
-	scale 12.000
+	pos_x -2304
+	pos_y 2304
+	scale 4.500
 }
-

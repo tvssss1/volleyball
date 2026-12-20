@@ -89,4 +89,22 @@
 			"XPGain"					"15"
 		}
 	}
+    "npc_volleyball_ball"
+    {
+        "BaseClass" "npc_dota_creature"
+        "Model" "models/vb/ball.vmdl"
+        "ModelScale" "1"
+        "Level" "1"
+        "AttackCapabilities" "DOTA_UNIT_CAP_NO_ATTACK"
+        "MovementCapabilities" "DOTA_UNIT_CAP_MOVE_NONE"
+        "MovementSpeed" "0"
+        "BoundsHullName" "DOTA_HULL_SIZE_SMALL"
+        "StatusHealth" "1"
+        "StatusMana" "0"
+        "VisionDaytimeRange" "0"
+        "VisionNighttimeRange" "0"
+        "IsAncient" "0"
+        "HasInventory" "0"
+        "TeamName" "DOTA_TEAM_NEUTRALS"
+    }
 }

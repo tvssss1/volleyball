@@ -1,15 +1,144 @@
-// Dota Heroes File
-// NOTE: This is not for creating new heroes, this is for taking a currently existing hero as a template and overriding
-// the specified key-value combinations.  Use override_hero <hero_to_override> for this.
 "DOTAHeroes"
 {
-	//=================================================================================================================
-	// HERO: Templar Assassin
-	//=================================================================================================================
-	"npc_dota_hero_templar_assassin_template"
-	{
-		"override_hero"				"npc_dota_hero_templar_assassin"			// Hero to override
-		"Ability1"					"templar_assassin_refraction_holdout"		// Ability 1
-		"VisionNighttimeRange"		"1800"										// Range of vision at night time.
-	}
+ // Clear inherited spells, innates and talents, including Invoker slots 7 to 24.
+ "npc_dota_hero_invoker"
+ {
+  "override_hero" "npc_dota_hero_invoker"
+  "Ability1" "vb_attack"
+  "Ability2" "vb_jump"
+  "Ability3" "vb_receive"
+  "Ability4" "vb_spike"
+  "Ability5" "vb_block"
+  "Ability6" "vb_dive"
+  "Ability7" "" "Ability8" "" "Ability9" "" "Ability10" "" "Ability11" ""
+  "Ability12" "" "Ability13" "" "Ability14" "" "Ability15" "" "Ability16" ""
+  "Ability17" "" "Ability18" "" "Ability19" "" "Ability20" "" "Ability21" ""
+  "Ability22" "" "Ability23" "" "Ability24" "" "Ability25" ""
+ }
+ "npc_dota_hero_nevermore"
+ {
+  "override_hero" "npc_dota_hero_nevermore"
+  "Ability1" "vb_attack"
+  "Ability2" "vb_jump"
+  "Ability3" "vb_receive"
+  "Ability4" "vb_spike"
+  "Ability5" "vb_block"
+  "Ability6" "vb_dive"
+  "Ability7" "" "Ability8" "" "Ability9" "" "Ability10" "" "Ability11" ""
+  "Ability12" "" "Ability13" "" "Ability14" "" "Ability15" "" "Ability16" ""
+  "Ability17" "" "Ability18" "" "Ability19" "" "Ability20" "" "Ability21" ""
+  "Ability22" "" "Ability23" "" "Ability24" "" "Ability25" ""
+ }
+ "npc_dota_hero_antimage"
+ {
+  "override_hero" "npc_dota_hero_antimage"
+  "Ability1" "vb_attack"
+  "Ability2" "vb_jump"
+  "Ability3" "vb_receive"
+  "Ability4" "vb_spike"
+  "Ability5" "vb_block"
+  "Ability6" "vb_dive"
+  "Ability7" "" "Ability8" "" "Ability9" "" "Ability10" "" "Ability11" ""
+  "Ability12" "" "Ability13" "" "Ability14" "" "Ability15" "" "Ability16" ""
+  "Ability17" "" "Ability18" "" "Ability19" "" "Ability20" "" "Ability21" ""
+  "Ability22" "" "Ability23" "" "Ability24" "" "Ability25" ""
+ }
+ "npc_dota_hero_marci"
+ {
+  "override_hero" "npc_dota_hero_marci"
+  "Ability1" "vb_attack"
+  "Ability2" "vb_jump"
+  "Ability3" "vb_receive"
+  "Ability4" "vb_spike"
+  "Ability5" "vb_block"
+  "Ability6" "vb_dive"
+  "Ability7" "" "Ability8" "" "Ability9" "" "Ability10" "" "Ability11" ""
+  "Ability12" "" "Ability13" "" "Ability14" "" "Ability15" "" "Ability16" ""
+  "Ability17" "" "Ability18" "" "Ability19" "" "Ability20" "" "Ability21" ""
+  "Ability22" "" "Ability23" "" "Ability24" "" "Ability25" ""
+ }
+ "npc_dota_hero_elder_titan"
+ {
+  "override_hero" "npc_dota_hero_elder_titan"
+  "Ability1" "vb_attack"
+  "Ability2" "vb_jump"
+  "Ability3" "vb_receive"
+  "Ability4" "vb_spike"
+  "Ability5" "vb_block"
+  "Ability6" "vb_dive"
+  "Ability7" "" "Ability8" "" "Ability9" "" "Ability10" "" "Ability11" ""
+  "Ability12" "" "Ability13" "" "Ability14" "" "Ability15" "" "Ability16" ""
+  "Ability17" "" "Ability18" "" "Ability19" "" "Ability20" "" "Ability21" ""
+  "Ability22" "" "Ability23" "" "Ability24" "" "Ability25" ""
+ }
+ "npc_dota_hero_monkey_king"
+ {
+  "override_hero" "npc_dota_hero_monkey_king"
+  "Ability1" "vb_attack"
+  "Ability2" "vb_jump"
+  "Ability3" "vb_receive"
+  "Ability4" "vb_spike"
+  "Ability5" "vb_block"
+  "Ability6" "vb_dive"
+  "Ability7" "" "Ability8" "" "Ability9" "" "Ability10" "" "Ability11" ""
+  "Ability12" "" "Ability13" "" "Ability14" "" "Ability15" "" "Ability16" ""
+  "Ability17" "" "Ability18" "" "Ability19" "" "Ability20" "" "Ability21" ""
+  "Ability22" "" "Ability23" "" "Ability24" "" "Ability25" ""
+ }
+ "npc_dota_hero_shadow_shaman"
+ {
+  "override_hero" "npc_dota_hero_shadow_shaman"
+  "Ability1" "vb_attack"
+  "Ability2" "vb_jump"
+  "Ability3" "vb_receive"
+  "Ability4" "vb_spike"
+  "Ability5" "vb_block"
+  "Ability6" "vb_dive"
+  "Ability7" "" "Ability8" "" "Ability9" "" "Ability10" "" "Ability11" ""
+  "Ability12" "" "Ability13" "" "Ability14" "" "Ability15" "" "Ability16" ""
+  "Ability17" "" "Ability18" "" "Ability19" "" "Ability20" "" "Ability21" ""
+  "Ability22" "" "Ability23" "" "Ability24" "" "Ability25" ""
+ }
+ "npc_dota_hero_ringmaster"
+ {
+  "override_hero" "npc_dota_hero_ringmaster"
+  "Ability1" "vb_attack"
+  "Ability2" "vb_jump"
+  "Ability3" "vb_receive"
+  "Ability4" "vb_spike"
+  "Ability5" "vb_block"
+  "Ability6" "vb_dive"
+  "Ability7" "" "Ability8" "" "Ability9" "" "Ability10" "" "Ability11" ""
+  "Ability12" "" "Ability13" "" "Ability14" "" "Ability15" "" "Ability16" ""
+  "Ability17" "" "Ability18" "" "Ability19" "" "Ability20" "" "Ability21" ""
+  "Ability22" "" "Ability23" "" "Ability24" "" "Ability25" ""
+ }
+ "npc_dota_hero_dazzle"
+ {
+  "override_hero" "npc_dota_hero_dazzle"
+  "Ability1" "vb_attack"
+  "Ability2" "vb_jump"
+  "Ability3" "vb_receive"
+  "Ability4" "vb_spike"
+  "Ability5" "vb_block"
+  "Ability6" "vb_dive"
+  "Ability7" "" "Ability8" "" "Ability9" "" "Ability10" "" "Ability11" ""
+  "Ability12" "" "Ability13" "" "Ability14" "" "Ability15" "" "Ability16" ""
+  "Ability17" "" "Ability18" "" "Ability19" "" "Ability20" "" "Ability21" ""
+  "Ability22" "" "Ability23" "" "Ability24" "" "Ability25" ""
+ }
+ "npc_dota_hero_techies"
+ {
+  "override_hero" "npc_dota_hero_techies"
+  "Ability1" "vb_attack"
+  "Ability2" "vb_jump"
+  "Ability3" "vb_receive"
+  "Ability4" "vb_spike"
+  "Ability5" "vb_block"
+  "Ability6" "vb_dive"
+  "Ability7" "" "Ability8" "" "Ability9" "" "Ability10" "" "Ability11" ""
+  "Ability12" "" "Ability13" "" "Ability14" "" "Ability15" "" "Ability16" ""
+  "Ability17" "" "Ability18" "" "Ability19" "" "Ability20" "" "Ability21" ""
+  "Ability22" "" "Ability23" "" "Ability24" "" "Ability25" ""
+ }
 }

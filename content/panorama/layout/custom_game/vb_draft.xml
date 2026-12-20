@@ -1,0 +1,41 @@
+<root>
+    <styles>
+        <include src="file://{resources}/styles/custom_game/vb_draft.css" />
+    </styles>
+    <scripts>
+        <include src="file://{resources}/scripts/custom_game/vb_draft.js" />
+    </scripts>
+    <Panel hittest="false">
+      <Panel id="VBPicker" class="VBDraft" hittest="false" visible="false">
+        <Panel class="VBChevrons" hittest="false" />
+        <Panel id="VBRoster" hittest="false">
+            <Panel class="VBRole Core" hittest="false">
+                <Panel class="VBHeading" hittest="false">
+                    <Panel class="VBIcon" />
+                    <Label text="CORE" />
+                </Panel>
+                <Panel id="VBCores" class="VBGrid" hittest="false">
+                    <Button id="npc_dota_hero_antimage" class="VBCard"><Panel class="VBFrame" hittest="false" /></Button>
+                    <Button id="npc_dota_hero_elder_titan" class="VBCard"><Panel class="VBFrame" hittest="false" /></Button>
+                    <Button id="npc_dota_hero_invoker" class="VBCard"><Panel class="VBFrame" hittest="false" /></Button>
+                    <Button id="npc_dota_hero_marci" class="VBCard"><Panel class="VBFrame" hittest="false" /></Button>
+                    <Button id="npc_dota_hero_monkey_king" class="VBCard"><Panel class="VBFrame" hittest="false" /></Button>
+                    <Button id="npc_dota_hero_nevermore" class="VBCard"><Panel class="VBFrame" hittest="false" /></Button>
+                </Panel>
+            </Panel>
+            <Panel class="VBRole Support" hittest="false">
+                <Panel class="VBHeading" hittest="false">
+                    <Panel class="VBIcon" />
+                    <Label text="SUPPORT" />
+                </Panel>
+                <Panel id="VBSupports" class="VBGrid" hittest="false">
+                    <Button id="npc_dota_hero_dazzle" class="VBCard"><Panel class="VBFrame" hittest="false" /></Button>
+                    <Button id="npc_dota_hero_ringmaster" class="VBCard"><Panel class="VBFrame" hittest="false" /></Button>
+                    <Button id="npc_dota_hero_shadow_shaman" class="VBCard"><Panel class="VBFrame" hittest="false" /></Button>
+                    <Button id="npc_dota_hero_techies" class="VBCard"><Panel class="VBFrame" hittest="false" /></Button>
+                </Panel>
+            </Panel>
+        </Panel>
+      </Panel>
+    </Panel>
+</root>

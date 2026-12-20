@@ -1,0 +1,108 @@
+.VBDraft {
+    width: 100%;
+    height: 100%;
+    background-color: gradient(linear, 0% 0%, 0% 100%, from(#09070e), color-stop(0.5, #21090e), to(#300a0b));
+}
+
+.VBChevrons {
+    width: 100%;
+    height: 100%;
+    background-image: url("file://{images}/custom_game/vb/chevrons.svg");
+    background-size: 100% 100%;
+    opacity: 0.62;
+}
+
+#VBRoster {
+    horizontal-align: center;
+    vertical-align: center;
+    flow-children: right;
+}
+
+.VBRole {
+    flow-children: down;
+}
+
+.Support {
+    margin-left: 108px;
+}
+
+.VBHeading {
+    flow-children: right;
+    margin: 0px 0px 10px 4px;
+}
+
+.VBHeading Label {
+    font-family: Radiance;
+    font-size: 21px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #a4afbd;
+    vertical-align: center;
+    text-shadow: 0px 2px 4px 2 #000000aa;
+}
+
+.VBIcon {
+    width: 23px;
+    height: 23px;
+    margin-right: 6px;
+    vertical-align: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.Core .VBIcon {
+    background-image: url("s2r://panorama/images/control_icons/filter_carry_png.vtex");
+    wash-color: #ef744a;
+}
+
+.Support .VBIcon {
+    background-image: url("s2r://panorama/images/control_icons/filter_support_png.vtex");
+    wash-color: #38c6b8;
+}
+
+.VBGrid {
+    flow-children: right-wrap;
+}
+
+#VBCores { width: 378px; }
+#VBSupports { width: 252px; }
+
+.VBCard {
+    width: 116px;
+    height: 194px;
+    margin: 5px;
+    background-color: #181319;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    saturation: 0.86;
+    brightness: 0.91;
+    box-shadow: #00000099 0px 3px 9px 0px;
+    transition-property: brightness, saturation, transform;
+    transition-duration: 0.12s;
+}
+
+.VBFrame {
+    width: 100%;
+    height: 100%;
+}
+
+.VBFrame {
+    background-color: gradient(linear, 0% 0%, 0% 100%, from(#00000000), color-stop(0.7, #00000000), to(#08060a55));
+    border: 1px solid #ffffff0a;
+}
+
+.VBCard:enabled:hover {
+    transform: translateY(-4px);
+    brightness: 1.24;
+    saturation: 1;
+}
+
+.VBCard:enabled:hover .VBFrame, .VBCard.Selected .VBFrame {
+    border: 2px solid #f6e5c4;
+}
+
+.VBCard:enabled:active { transform: translateY(0px); }
+.VBCard.Unavailable { brightness: 0.34; saturation: 0; }
+.VBCard.Selected { brightness: 1.12; saturation: 1; }
